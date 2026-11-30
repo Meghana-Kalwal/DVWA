@@ -1,17 +1,17 @@
 {
-  "pipeline_run_id": "45151865331",
-  "pipeline_run_number": "42",
-  "commit": "f7118c71d3ba3ed3e8fc22257386a99de7d234ff",
+  "pipeline_run_id": "46403244356",
+  "pipeline_run_number": "43",
+  "commit": "45b52f2d9e86dee46eac7d35dca24e24c46165cf",
   "ref": "refs/heads/master",
-  "timestamp": "2026-11-23T10:04:52Z",
+  "timestamp": "2026-11-30T10:52:27Z",
   "repository": "https://github.com/Meghana-Kalwal/DVWA",
   "tools": {
     "semgrep": {
       "tool": "semgrep",
       "tool_type": "SAST",
-      "scan_start": "2026-11-23T09:58:53Z",
-      "scan_end": "2026-11-23T09:59:13Z",
-      "ttd_seconds": 20,
+      "scan_start": "2026-11-30T10:47:21Z",
+      "scan_end": "2026-11-30T10:47:40Z",
+      "ttd_seconds": 19,
       "total_findings": 109,
       "critical": 47,
       "high": 62,
@@ -21,43 +21,43 @@
         "p/security-audit",
         "p/secrets"
       ],
-      "run_id": "45151865331",
-      "commit": "f7118c71d3ba3ed3e8fc22257386a99de7d234ff"
+      "run_id": "46403244356",
+      "commit": "45b52f2d9e86dee46eac7d35dca24e24c46165cf"
     },
     "sonarcloud": {
       "tool": "sonarcloud",
       "tool_type": "SAST",
-      "scan_start": "2026-11-23T09:58:52Z",
-      "scan_end": "2026-11-23T09:59:00Z",
-      "ttd_seconds": 8,
+      "scan_start": "2026-11-30T10:47:23Z",
+      "scan_end": "2026-11-30T10:47:30Z",
+      "ttd_seconds": 7,
       "status": "failed_or_skipped",
       "dashboard_url": "https://sonarcloud.io/project/overview?id=",
       "note": "Detailed results visible in SonarCloud dashboard",
-      "run_id": "45151865331",
-      "commit": "f7118c71d3ba3ed3e8fc22257386a99de7d234ff"
+      "run_id": "46403244356",
+      "commit": "45b52f2d9e86dee46eac7d35dca24e24c46165cf"
     },
     "owasp_zap": {
       "tool": "owasp_zap",
       "tool_type": "DAST",
       "target": "http://localhost:4280",
-      "scan_start": "2026-11-23T09:59:33Z",
-      "scan_end": "2026-11-23T10:04:38Z",
-      "ttd_seconds": 305,
+      "scan_start": "2026-11-30T10:47:55Z",
+      "scan_end": "2026-11-30T10:52:17Z",
+      "ttd_seconds": 262,
       "total_findings": 41,
       "high": 3,
       "medium": 10,
       "low": 12,
       "scan_mode": "full-scan",
-      "run_id": "45151865331",
-      "commit": "f7118c71d3ba3ed3e8fc22257386a99de7d234ff"
+      "run_id": "46403244356",
+      "commit": "45b52f2d9e86dee46eac7d35dca24e24c46165cf"
     },
     "w3af": {
       "tool": "w3af",
       "tool_type": "DAST",
       "target": "http://localhost:4280/",
-      "scan_start": "2026-11-23T09:59:32Z",
-      "scan_end": "2026-11-23T09:59:45Z",
-      "ttd_seconds": 13,
+      "scan_start": "2026-11-30T10:47:56Z",
+      "scan_end": "2026-11-30T10:48:11Z",
+      "ttd_seconds": 15,
       "total_findings": 0,
       "scan_status": "success",
       "plugins": [
@@ -72,17 +72,17 @@
         "xxe"
       ],
       "note": "w3af may timeout on large applications; results represent partial or full scan",
-      "run_id": "45151865331",
-      "commit": "f7118c71d3ba3ed3e8fc22257386a99de7d234ff"
+      "run_id": "46403244356",
+      "commit": "45b52f2d9e86dee46eac7d35dca24e24c46165cf"
     }
   },
   "aggregated": {
     "total_findings_all_tools": 150,
     "ttd_by_tool_seconds": {
-      "semgrep": 20,
-      "sonarcloud": 8,
-      "owasp_zap": 305,
-      "w3af": 13
+      "semgrep": 19,
+      "sonarcloud": 7,
+      "owasp_zap": 262,
+      "w3af": 15
     },
     "fastest_tool": "sonarcloud",
     "slowest_tool": "owasp_zap"
